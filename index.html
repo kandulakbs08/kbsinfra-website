@@ -4,138 +4,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KBS INFRA PVT LTD | Construction & Infrastructure</title>
-<meta name="description" content="KBS Infra Pvt Ltd - Industrial, pharmaceutical, commercial, residential and infrastructure construction in Telangana and Andhra Pradesh.">
+<meta name="description" content="KBS Infra Pvt Ltd – Industrial, pharmaceutical, commercial, residential and infrastructure construction in Telangana and Andhra Pradesh.">
+<title>KBS Infra Pvt Ltd | Engineering Landmarks</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+:root {
+  --navy:#07182c;
+  --navy2:#102b47;
+  --gold:#d6ad55;
+  --ivory:#f5f0e5;
+  --white:#fff;
+  --muted:#b9c3cf;
+}
+*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#202a38;background:#fff;line-height:1.6}
-header{background:#101d35;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.logo{font-size:25px;font-weight:bold;letter-spacing:2px;color:#d9b45b}
-.logo span{color:white;font-size:12px;display:block;letter-spacing:4px}
-nav a{color:white;text-decoration:none;margin-left:22px;font-size:14px}
-nav a:hover{color:#d9b45b}
-.hero{min-height:560px;background:linear-gradient(90deg,rgba(9,20,39,.94),rgba(9,20,39,.65)),linear-gradient(135deg,#263d5d,#101d35);display:flex;align-items:center;padding:70px 9%;color:white}
-.hero-content{max-width:750px}
-.eyebrow{color:#d9b45b;letter-spacing:4px;font-size:13px;font-weight:bold}
-h1{font-size:clamp(38px,6vw,68px);line-height:1.12;margin:20px 0}
-.hero p{font-size:18px;color:#e0e5ed;max-width:620px}
-.btn{display:inline-block;margin-top:28px;background:#d9b45b;color:#101d35;padding:13px 25px;text-decoration:none;font-weight:bold}
-section{padding:80px 9%}
-.section-title{text-align:center;margin-bottom:45px}
-.section-title small{color:#b18b36;letter-spacing:3px;font-weight:bold}
-.section-title h2{font-size:34px;color:#101d35;margin-top:8px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
-.about-panel{background:#101d35;color:white;padding:40px;border-left:5px solid #d9b45b}
-.about-panel strong{color:#d9b45b;font-size:42px;display:block}
-.about h2{font-size:34px;color:#101d35;margin-bottom:18px}
-.about p{color:#5c6572;margin-bottom:14px}
-.services{background:#f4f5f7}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:white;padding:30px 25px;border-bottom:3px solid #d9b45b;min-height:190px}
-.card .number{color:#b18b36;font-size:13px;font-weight:bold;letter-spacing:2px}
-.card h3{color:#101d35;margin:13px 0}
-.card p{color:#667080;font-size:14px}
-.why{background:#101d35;color:white;text-align:center}
-.why h2{font-size:34px;margin-bottom:18px}
-.why p{max-width:750px;margin:auto;color:#d6dce5}
-.values{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;margin-top:35px}
-.values strong{color:#d9b45b;font-size:18px}
-.contact{text-align:center}
-.contact p{color:#626d7b;margin:10px}
-footer{background:#0b1425;color:#b9c1ce;text-align:center;padding:25px;font-size:13px}
-@media(max-width:750px){
-header{flex-direction:column;gap:12px}
-nav a{margin:0 7px;font-size:12px}
-.about{grid-template-columns:1fr}
-.cards{grid-template-columns:1fr}
-section{padding:60px 7%}
-.hero{min-height:480px;padding:60px 7%}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--navy);color:var(--ivory);line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{height:82px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#061426;border-bottom:1px solid #b9904a55;position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:800;letter-spacing:2px;color:var(--gold)}
+.brand img{width:48px;height:48px;object-fit:contain}
+.brand small{display:block;font-size:9px;letter-spacing:3px;color:var(--ivory);font-weight:400}
+nav{display:flex;gap:26px;font-size:13px;letter-spacing:1px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:590px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,19,35,.98),rgba(5,19,35,.85) 48%,rgba(5,19,35,.25)),url('kbs-homepage.png') center/cover no-repeat}
+.hero-content{max-width:680px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,70px);line-height:1.08;margin:22px 0;color:var(--ivory);font-weight:500}
+h1 span{color:var(--gold)}
+.hero p{font-size:17px;color:#d2d9e1;max-width:570px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.btn{padding:14px 24px;border:1px solid var(--gold);font-size:12px;letter-spacing:1px;font-weight:bold}
+.btn.primary{background:var(--gold);color:#101c2b}
+.btn:hover{background:var(--ivory);color:var(--navy)}
+section{padding:82px 8%}
+.section-title{font:40px Georgia,serif;margin:10px 0 18px}
+.section-title span{color:var(--gold)}
+.intro{max-width:720px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);background:#0d2540;border-top:1px solid #d6ad5555;border-bottom:1px solid #d6ad5555;padding:35px 7%;gap:20px;text-align:center}
+.stat strong{display:block;font:42px Georgia,serif;color:var(--gold)}
+.stat span{font-size:11px;letter-spacing:1.5px;color:var(--ivory);text-transform:uppercase}
+.services{background:#f1eee7;color:var(--navy)}
+.services .intro{color:#536171}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.card{padding:28px;background:white;border:1px solid #ded8ca;min-height:190px}
+.card .number{font:28px Georgia,serif;color:#b58b3d}
+.card h3{font:22px Georgia,serif;margin:14px 0 8px}
+.card p{font-size:14px;color:#536171;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-panel{padding:38px;border:1px solid #b9904a66;background:#0c223a}
+.about-panel strong{font:30px Georgia,serif;color:var(--gold)}
+.about-panel p{color:var(--muted)}
+.projects{background:#0c223a}
+.project-note{padding:28px;border:1px solid #b9904a66;color:var(--muted);margin-top:25px}
+.contact{background:#f1eee7;color:var(--navy)}
+.contact .intro{color:#536171}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;margin-top:30px}
+.contact-card{padding:28px;background:white;border:1px solid #ded8ca}
+.contact-card p{margin:10px 0}
+.contact-card a{color:#8a6528}
+footer{padding:28px 8%;background:#04101e;color:#9ca9b7;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer strong{color:var(--gold)}
+@media(max-width:760px){
+ header{height:auto;padding:16px 5%;align-items:flex-start;gap:12px;flex-direction:column}
+ nav{gap:14px;flex-wrap:wrap;font-size:11px}
+ .hero{min-height:520px;padding:70px 7%;background-position:60% center}
+ .stats{grid-template-columns:repeat(2,1fr);padding:28px 5%}
+ .cards{grid-template-columns:1fr}
+ .about,.contact-grid{grid-template-columns:1fr}
+ section{padding:60px 7%}
 }
 </style>
 </head>
 <body>
 <header>
-  <img src="kbs-infra-logo.webp (1).png" alt="KBS Infra Pvt Ltd" style="height:60px;width:auto;display:block;">
+  <a class="brand" href="#home">
+    <img src="kbs-infra-logo.webp.png" alt="KBS Infra logo">
+    <span>KBS INFRA<small>PRIVATE LIMITED</small></span>
+  </a>
   <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
   </nav>
 </header>
 
 <main>
 <section class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">BUILDING TRUST. CREATING THE FUTURE.</div>
-    <h1>Engineering Excellence.<br>Building Tomorrow.</h1>
-    <p>KBS Infra delivers construction and infrastructure solutions with a commitment to quality, reliability and lasting value.</p>
-    <a class="btn" href="#contact">DISCUSS YOUR PROJECT</a>
+    <div class="eyebrow">BUILDING WITH PURPOSE • ENGINEERING WITH PRECISION</div>
+    <h1>Engineering Landmarks for a <span>Better Tomorrow.</span></h1>
+    <p>KBS Infra delivers construction solutions across industrial, pharmaceutical, commercial, residential and infrastructure sectors.</p>
+    <div class="actions">
+      <a class="btn primary" href="#contact">DISCUSS YOUR PROJECT</a>
+      <a class="btn" href="#projects">EXPLORE OUR PROJECTS</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat"><strong>35+</strong><span>Years of Family Experience</span></div>
+  <div class="stat"><strong>14+</strong><span>Industrial Projects</span></div>
+  <div class="stat"><strong>8+</strong><span>Apartment Buildings</span></div>
+  <div class="stat"><strong>45+</strong><span>Independent Houses</span></div>
+</div>
+
+<section class="services" id="services">
+  <div class="eyebrow">WHAT WE DO</div>
+  <h2 class="section-title">Our <span>Services</span></h2>
+  <p class="intro">Construction and infrastructure capabilities focused on quality, planning, engineering and dependable project execution.</p>
+  <div class="cards">
+    <article class="card"><div class="number">01</div><h3>Industrial Construction</h3><p>Industrial buildings, factories, warehouses and manufacturing facilities.</p></article>
+    <article class="card"><div class="number">02</div><h3>Pharmaceutical Projects</h3><p>Civil construction solutions for pharmaceutical and allied facilities.</p></article>
+    <article class="card"><div class="number">03</div><h3>Commercial Buildings</h3><p>Commercial spaces and buildings designed around functional requirements.</p></article>
+    <article class="card"><div class="number">04</div><h3>Residential Projects</h3><p>Apartment buildings and independent residential homes.</p></article>
+    <article class="card"><div class="number">05</div><h3>Civil & Structural Works</h3><p>Building construction and structural civil engineering works.</p></article>
+    <article class="card"><div class="number">06</div><h3>Infrastructure & Roads</h3><p>Infrastructure development and road-related construction works.</p></article>
   </div>
 </section>
 
 <section id="about">
   <div class="about">
     <div>
-      <h2>Building on Experience. Moving Towards the Future.</h2>
-      <p>KBS Infra Pvt Ltd is a construction and infrastructure company based in Hyderabad, Telangana.</p>
-      <p>With more than 35 years of construction industry experience behind its leadership, the company is focused on delivering dependable solutions across industrial, pharmaceutical, commercial and residential sectors.</p>
-      <p>Our approach is built on professional project execution, quality workmanship and long-term relationships.</p>
+      <div class="eyebrow">OUR FOUNDATION</div>
+      <h2 class="section-title">Experience Built Over <span>Decades.</span></h2>
+      <p class="intro">KBS Infra brings together a family legacy of construction experience and professional engineering expertise. Founded on a commitment to quality and responsible execution, we aim to build lasting relationships through dependable work.</p>
     </div>
     <div class="about-panel">
-      <strong>35+ Years</strong>
-      <h3>Construction Industry Experience</h3>
-      <p>Leadership experience guiding our commitment to quality construction and dependable project delivery.</p>
+      <strong>Kandula Balaji</strong>
+      <p>Founder</p>
+      <p>Bringing more than 35 years of construction industry experience across residential, industrial and infrastructure works.</p>
+      <hr style="border-color:#b9904a55">
+      <strong style="font-size:23px">Engineering-led execution</strong>
+      <p>Our approach combines practical construction knowledge, technical planning and a focus on project requirements.</p>
     </div>
   </div>
 </section>
 
-<section class="services" id="services">
-  <div class="section-title">
-    <small>WHAT WE DO</small>
-    <h2>Our Areas of Expertise</h2>
-  </div>
-  <div class="cards">
-    <div class="card"><div class="number">01 / INDUSTRIAL</div><h3>Industrial Construction</h3><p>Construction solutions for factories, industrial facilities and manufacturing spaces.</p></div>
-    <div class="card"><div class="number">02 / PHARMACEUTICAL</div><h3>Pharmaceutical Facilities</h3><p>Construction services for pharmaceutical and related industrial facilities.</p></div>
-    <div class="card"><div class="number">03 / COMMERCIAL</div><h3>Commercial Projects</h3><p>Functional and dependable construction for commercial developments.</p></div>
-    <div class="card"><div class="number">04 / RESIDENTIAL</div><h3>Residential Projects</h3><p>Homes and residential buildings planned around quality and practical needs.</p></div>
-    <div class="card"><div class="number">05 / INFRASTRUCTURE</div><h3>Infrastructure & Roads</h3><p>Civil works and infrastructure development solutions.</p></div>
-    <div class="card"><div class="number">06 / CIVIL & STRUCTURAL</div><h3>Civil & Structural Works</h3><p>Construction and structural works with a focus on execution and durability.</p></div>
-  </div>
-</section>
-
-<section class="why">
-  <h2>Our Commitment</h2>
-  <p>We believe every successful project begins with trust, careful planning and a commitment to quality. Our goal is to build lasting value for every client and every development.</p>
-  <div class="values">
-    <div><strong>Quality</strong><br>Workmanship</div>
-    <div><strong>Integrity</strong><br>In Every Commitment</div>
-    <div><strong>Reliability</strong><br>Project Delivery</div>
-  </div>
+<section class="projects" id="projects">
+  <div class="eyebrow">OUR WORK</div>
+  <h2 class="section-title">Projects & <span>Experience</span></h2>
+  <p class="intro">Our experience spans industrial facilities, apartment buildings and independent residential projects.</p>
+  <div class="project-note">Project photographs and verified project details will be added here. We will showcase completed work with accurate project descriptions and locations.</div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="section-title">
-    <small>LET'S BUILD TOGETHER</small>
-    <h2>Contact KBS Infra</h2>
+  <div class="eyebrow">LET'S BUILD TOGETHER</div>
+  <h2 class="section-title">Start a <span>Conversation.</span></h2>
+  <p class="intro">Have a construction or infrastructure project in mind? Contact our team to discuss your requirements.</p>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <h3>Contact Information</h3>
+      <p><strong>Phone:</strong> <a href="tel:+919000705094">9000705094</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+917569705094">7569705094</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+919849013717">9849013717</a></p>
+      <p><strong>Phone:</strong> <a href="tel:+919666295504">9666295504</a></p>
+      <p><strong>Email:</strong> <a href="mailto:Kandulakbs08@gmail.com">Kandulakbs08@gmail.com</a></p>
+    </div>
+    <div class="contact-card">
+      <h3>Discuss Your Project</h3>
+      <p>For project enquiries and business discussions, reach out to us directly.</p>
+      <p><a class="btn primary" style="display:inline-block;margin-top:12px" href="https://wa.me/919000705094?text=Hello%20KBS%20Infra%2C%20I%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">WHATSAPP ENQUIRY</a></p>
+    </div>
   </div>
-  <p><strong>KBS INFRA PVT LTD</strong></p>
-  <p>Hyderabad, Telangana, India</p>
-  <p>Phone: <a href="tel:9000705094">9000705094</a> / <a href="tel:7569705094">7569705094</a></p>
-<p><a href="tel:9849013717">9849013717</a> / <a href="tel:9666295504">9666295504</a></p>
-  <p>Email: <a href="mailto:Kandulakbs08@gmail.com">Kandulakbs08@gmail.com</a></p>
-
-<a href="https://wa.me/919000705094?text=Hello%20KBS%20Infra%2C%20I%20am%20interested%20in%20your%20construction%20services."
-   target="_blank"
-   style="display:inline-block;background:#25D366;color:white;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:12px;">
-   WhatsApp Enquiry
-</a>
-  <a class="btn" href="mailto:">ENQUIRE ABOUT A PROJECT</a>
 </section>
 </main>
 
-<footer>© 2026 KBS INFRA PVT LTD. All Rights Reserved.</footer>
+<footer>
+  <span><strong>KBS INFRA PVT LTD</strong> — Engineering Landmarks for a Better Tomorrow.</span>
+  <span>© 2026 KBS Infra. All rights reserved.</span>
+</footer>
 </body>
 </html>
